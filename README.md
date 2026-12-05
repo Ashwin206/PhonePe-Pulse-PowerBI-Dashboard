@@ -2,6 +2,8 @@
 
 Interactive geo-visualisation dashboard built in **Power BI Desktop** on the PhonePe Pulse data (BADM project).
 
+Project Video : https://drive.google.com/file/d/1jaSwk7KEDc2e16eiQJUyS2efGUvfjYYm/view?usp=drive_link
+
 ## Files
 - `PhonePe_Dashboard.pbix` - the Power BI report
 - `PhonePe_Dashboard.pdf` - PDF export of the dashboard
